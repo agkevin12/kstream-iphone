@@ -135,3 +135,9 @@ input,textarea,select{max-width:100%}td,.panel,.stat-card{overflow-wrap:anywhere
 .expense-concept{margin:0;font-size:14px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere}
 .expense-actions{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:8px;margin-top:3px}
 .expense-actions .button{min-height:44px;min-width:44px;font-size:12px}
+
+/* Quitar de Vence sin eliminar el registro ni afectar ventas o ganancias. */
+.due-actions{position:relative}
+.due-hide-button{width:34px;height:34px;align-self:flex-end;border:1px solid #f0d4d1;border-radius:9px;background:#fff4f2;color:#c6534d;font-size:23px;line-height:1;cursor:pointer}
+.due-hide-button:hover{background:#ffe8e5}
+.due-hide-button:focus-visible{outline:3px solid #c6534d55;outline-offset:2px}
